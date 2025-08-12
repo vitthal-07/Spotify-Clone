@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="spotify.css" />
+    <link rel="stylesheet" href="utility.css" />
+    <title>Spotify-Web Player</title>
+    <link id="titleimg" rel="icon" type="image/x-icon" href="IMG/logoo.png" />
+  </head>
+
+  <body style="color: white">
+    <div class="container flex bg-black">
+      <div class="left bg-black">
+        <div class="home bg-grey rounded m1 p1">
+          <div class="logo invert"><img src="SVG/logo.svg" alt="Logo" /></div>
+          <ul>
+            <li class="fontcolor">
+              <img class="invert" src="SVG/home.svg" alt="Home" />Home
+            </li>
+            <li class="fontcolor">
+              <img class="invert" src="SVG/search.svg" alt="Search" />Search
+            </li>
+          </ul>
+        </div>
+
+        <div class="rounded bg-grey items-center library m1 p1">
+          <div class="heading flex">
+            <img src="SVG/lib.svg" class="invert" />
+            <h2>Your Library</h2>
+            <img class="invert plus" src="SVG/plus.svg" />
+          </div>
+
+          <div class="lists">
+            <ul>
+              <!-- List items go here -->
+            </ul>
+          </div>
+        </div>
+
+        <div class="foot">
+          <footer class="footer">
+            <a href="https://www.spotify.com/in-en/legal/">Legal</a>
+            <a href="https://www.spotify.com/in-en/safetyandprivacy/">Safety</a>
+            <a href="https://www.spotify.com/in-en/legal/privacy-policy/"
+              >Privacy Policy</a
+            >
+            <a href="https://www.spotify.com/in-en/legal/cookies-policy/"
+              >Cookies</a
+            >
+            <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3"
+              >About Ads</a
+            >
+            <a href="https://www.spotify.com/in-en/accessibility/"
+              >Accessibility</a
+            >
+            <a
+              href="https://www.spotify.com/legal/cookies-policy/"
+              target="_blank"
+              rel="noopener"
+              >Cookies</a
+            >
+          </footer>
+        </div>
+      </div>
+
+      <div class="right rounded bg-grey">
+        <div class="header rounded flex">
+          <div class="nav">
+            <img src="SVG/left.svg" />
+            <img src="SVG/right.svg" />
+          </div>
+
+          <div class="buttons">
+            <button class="bg-grey" style="color: white">Sign Up</button>
+            <button>Log in</button>
+          </div>
+        </div>
+
+        <div class="spotifyplaylist bg-grey">
+          <h1></h1>
+          <div class="cardcontainer">
+            <div class="artists">
+              <div class="artisthead flex">
+                <h1 id="pop">Popular Artists</h1>
+                <pre>Show all</pre>
+              </div>
+
+              <div class="cards">
+                <div class="pritam">
+                  <img src="IMG/pritam.jpeg" />
+                  <h1>Pritam</h1>
+                  <p>Artist</p>
+                </div>
+
+                <div class="arijit">
+                  <img
+                    src="https://i.scdn.co/image/ab676161000051740261696c5df3be99da6ed3f3"
+                  />
+                  <h1>Arijit Singh</h1>
+                  <p>Artist</p>
+                </div>
+
+                <div class="A.R Rahman">
+                  <img
+                    src="https://i.scdn.co/image/ab67616100005174b19af0ea736c6228d6eb539c"
+                  />
+                  <h1>A.R Rahman</h1>
+                  <p>Artist</p>
+                </div>
+
+                <div class="anirudh">
+                  <img
+                    src="https://i.scdn.co/image/ab67616100005174fc7c542c04b5f7dc8f1b1c16"
+                  />
+                  <h1>Anirudh Ravichandar</h1>
+                  <p>Artist</p>
+                </div>
+
+                <div class="shreya">
+                  <img
+                    src="https://i.scdn.co/image/ab6761610000517436a7262247318ff0f1ad00da"
+                  />
+                  <h1>Shreya Ghoshal</h1>
+                  <p>Artist</p>
+                </div>
+
+                <div class="darshan">
+                  <img
+                    src="https://i.scdn.co/image/ab67616100005174e1e00861cdb6bf56b14a1118"
+                  />
+                  <h1>Darshan Raval</h1>
+                  <p>Artist</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="Playlist">
+            <div class="albums">
+              <div class="albumhead flex">
+                <h1 id="pop">Popular Albums</h1>
+                <p>Show all</p>
+              </div>
+
+              <div class="albums">
+                <div class="pritam">
+                  <img
+                    src="https://i.scdn.co/image/ab67616d00001e029bb2d30b01ac2cada8a8ad03"
+                  />
+                  <h1>Ek Tha Raja</h1>
+                  <pre>Badshah</pre>
+                </div>
+
+                <div class="ANIMAL">
+                  <img
+                    src="https://i.scdn.co/image/ab67616d00001e025f3ede47954a93aa03efe5f9"
+                  />
+                  <h1>ANIMAL</h1>
+                  <pre>Manan Bhardwaj, Vishal Mishra, jaani</pre>
+                </div>
+
+                <div class="Aashiqui2">
+                  <img
+                    src="https://i.scdn.co/image/ab67616d00001e026404721c1943d5069f0805f3"
+                  />
+                  <h1>Aashiqui2</h1>
+                  <pre>Mithoon, Ankit Tiwari, Ganguli</pre>
+                </div>
+
+                <div class="Moosetape">
+                  <img
+                    src="https://i.scdn.co/image/ab67616d00001e021d1cc2e40d533d7bcebf5dae"
+                  />
+                  <h1>Moosetape</h1>
+                  <pre>Siddhu Moose Wala</pre>
+                </div>
+
+                <div class="Dekha Tenu">
+                  <img
+                    src="https://i.scdn.co/image/ab67616d00001e02c3be0e4563f5564640effc13"
+                  />
+                  <h1>Dekha Tenu</h1>
+                  <pre>Janni, Mohammad Faiz</pre>
+                </div>
+
+                <div class="Still Rollin">
+                  <img
+                    src="https://i.scdn.co/image/ab67616d00001e021a8c4618eda885a406958dd0"
+                  />
+                  <h1>Still Rollin</h1>
+                  <pre>Shubh</pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="Playlist">
+            <div class="albums">
+              <div class="albumhead flex">
+                <h1 id="pop">Popular radio</h1>
+                <p>Show all</p>
+              </div>
+
+              <div class="albums">
+                <div class="pritam">
+                  <img
+                    src="https://seeded-session-images.scdn.co/v2/img/540/r/artist/07iEy1AecUPVzfC2J2gCHR/en"
+                  />
+                  <h1>Ikka Radio</h1>
+                  <pre>With Karma, Raga, Muhaffad and more</pre>
+                </div>
+
+                <div class="ANIMAL">
+                  <img
+                    src="https://seeded-session-images.scdn.co/v2/img/540/r/artist/4YRxDV8wJFPHPTeXepOstw/en-GB"
+                  />
+                  <h1>Arijit Singh Radio</h1>
+                  <pre>With Neha kakar, Pritam, KK and more</pre>
+                </div>
+
+                <div class="Aashiqui2">
+                  <img
+                    src="https://seeded-session-images.scdn.co/v2/img/540/r/artist/70B80Lwx2sxti0M1Ng9e8K/en-GB"
+                  />
+                  <h1>Udit Narayan</h1>
+                  <pre>With Kumar Sanu, Alka Yagnik</pre>
+                </div>
+
+                <div class="Moosetape">
+                  <img
+                    src="https://seeded-session-images.scdn.co/v2/img/540/r/artist/2ae6PxICSOZHvjqiCcgon8/en-GB"
+                  />
+                  <h1>S.P Balasubrah...</h1>
+                  <pre>With Mano, IIyaraja, S.J...</pre>
+                </div>
+
+                <div class="Still Rollin">
+                  <img
+                    src="https://seeded-session-images.scdn.co/v2/img/540/r/artist/2FKWNmZWDBZR4dE5KX4plR/en-GB"
+                  />
+                  <h1>Diljit Dosanjh</h1>
+                  <pre>With Garry Sandhu, Ranjeet Bawa...</pre>
+                </div>
+
+                <div class="Dekha Tenu">
+                  <img
+                    src="https://seeded-session-images.scdn.co/v2/img/540/r/artist/0GF4shudTAFv8ak9eWdd4Y/en-GB"
+                  />
+                  <h1>Kishor Kumar</h1>
+                  <pre>With Mohammad Rafi, Asha Bhosale, R.D...</pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="playbar">
+          <div class="songtime"></div>
+
+          <div class="songinfo"></div>
+          <div class="songbuttons invert">
+            <img id="previous" src="SVG/previous.svg" alt="" />
+            <img id="play" src="SVG/play.svg" alt="" />
+            <img id="next" src="SVG/next.svg" alt="" />
+          </div>
+          <div class="seekbar-wrapper">
+            <input type="range" id="seekbar" value="0" min="0" max="100" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="spotify.js"></script>
+  </body>
+</html>
