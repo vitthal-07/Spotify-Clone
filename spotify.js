@@ -34,16 +34,35 @@ const playMusic = (track) => {
   currentSong.src = track;
   currentSong.play();
   play.src = "SVG/pause.svg";
-  const songName = track
+
+  // Clean up song name properly
+  let songName = track
     .split("/")
     .pop()
     .replace(/\.mp3$/, "")
     .replaceAll("%20", " ");
-  //songName = songName.replace(/_320\(PagalWorld\.com\.sb\)/, "");
+
+  // Remove common unwanted patterns
+  songName = songName
+    .replace(/_320\(PagalWorld\.com\.sb\)/, "")
+    .replace(/\(PagalWorld\.com\.sb\)/, "")
+    .replace(/_320/, "")
+    .replace(/PagalWorld/gi, "")
+    .replace(/\.com\.sb/gi, "")
+    .trim();
 
   document.querySelector(".songinfo").innerHTML = decodeURI(songName);
   document.querySelector(".songtime").innerHTML = "00:00 / 00:00";
   seekbar.value = 0; // Reset seekbar when a new song starts
+
+  // Highlight active song
+  Array.from(document.querySelectorAll(".lists li")).forEach((li, idx) => {
+    if (idx === currentSongIndex) {
+      li.classList.add("active-song");
+    } else {
+      li.classList.remove("active-song");
+    }
+  });
 };
 
 const playNextSong = () => {
@@ -62,19 +81,30 @@ async function main() {
 
   let songUL = document.querySelector(".lists ul");
   for (const song of songs) {
+    // Clean up song name for display
+    let displayName = song
+      .split("/")
+      .pop()
+      .replace(/\.mp3$/, "")
+      .replaceAll("%20", " ");
+
+    // Remove unwanted patterns
+    displayName = displayName
+      .replace(/_320\(PagalWorld\.com\.sb\)/, "")
+      .replace(/\(PagalWorld\.com\.sb\)/, "")
+      .replace(/_320/, "")
+      .replace(/PagalWorld/gi, "")
+      .replace(/\.com\.sb/gi, "")
+      .trim();
+
     songUL.innerHTML += `
-      <li>
+      <li class="list-hover">
         <img src="SVG/music.svg" class="invert">
         <div class="info">
-          <div>${song
-            .split("/")
-            .pop()
-            .replace(/\.mp3$/, "")
-            .replaceAll("%20", " ")}</div>
+          <div>${decodeURI(displayName)}</div>
           <div>Artist Name</div>
         </div>
         <div class="playnow flex">
-          Play Now
           <img src="SVG/play.svg" class="invert">
         </div>
       </li>`;
